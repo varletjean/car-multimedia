@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="car_background_top">#FF0E2236</color>
+    <color name="car_background">#FF04080D</color>
+    <color name="car_rail">#FF070D14</color>
+    <color name="car_surface">#FF122233</color>
+    <color name="car_outline">#FF26445F</color>
+    <color name="car_accent">#FF00B0F0</color>
+    <color name="car_text_secondary">#FFA9BBCB</color>
+    <color name="car_ripple">#4D00B0F0</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,10 @@
+<resources>
+    <dimen name="rail_width">112dp</dimen>
+    <dimen name="rail_icon">56dp</dimen>
+    <dimen name="rail_collapse">72dp</dimen>
+    <dimen name="rail_handle_thickness">40dp</dimen>
+    <dimen name="rail_handle_length">120dp</dimen>
+    <!-- O dobro do ícone normal do Android (48dp). -->
+    <dimen name="app_icon">96dp</dimen>
+    <dimen name="app_icon_padding">18dp</dimen>
+</resources>

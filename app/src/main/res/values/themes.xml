@@ -1,0 +1,47 @@
+<resources>
+    <style name="Theme.MultimediaCarApp" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/car_accent</item>
+        <item name="colorSecondary">@color/car_accent</item>
+        <item name="colorSurface">@color/car_surface</item>
+        <item name="android:windowBackground">@color/car_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/car_background</item>
+    </style>
+
+    <style name="Widget.Car.RailItem" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_rail_item</item>
+        <item name="android:drawablePadding">6dp</item>
+        <item name="android:gravity">center_horizontal</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="Widget.Car.App" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center_horizontal</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+
+    <style name="Widget.Car.AppIcon" parent="">
+        <item name="android:layout_width">@dimen/app_icon</item>
+        <item name="android:layout_height">@dimen/app_icon</item>
+        <item name="android:background">@drawable/bg_app_icon</item>
+        <item name="android:duplicateParentState">true</item>
+        <item name="android:padding">@dimen/app_icon_padding</item>
+    </style>
+
+    <style name="Widget.Car.AppLabel" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+</resources>

@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Multimedia Car App</string>
+    <string name="home">Início</string>
+    <string name="maps">Maps</string>
+    <string name="spotify">Spotify</string>
+    <string name="split">Dividir</string>
+    <string name="reverse_camera">Abrir câmera de ré</string>
+    <string name="app_maps">Navegação</string>
+    <string name="app_spotify">Música</string>
+    <string name="app_split">Tela dividida</string>
+    <string name="collapse_rail">Recolher menu</string>
+    <string name="expand_rail">Mostrar menu</string>
+    <string name="date_format" translatable="false">EEEE, d MMMM</string>
+
+    <string name="menu_position">Posição do menu</string>
+    <string name="position_left">Esquerda</string>
+    <string name="position_right">Direita</string>
+    <string name="position_top">Em cima</string>
+    <string name="position_bottom">Embaixo</string>
+
+    <string name="wifi">Wi-Fi</string>
+    <string name="wifi_connected">Wi-Fi conectado</string>
+    <string name="wifi_disconnected">Sem Wi-Fi</string>
+
+    <string name="select_camera">Selecionar câmera</string>
+    <string name="select_camera_title">Qual câmera usar como câmera de ré?</string>
+    <string name="camera_back">Câmera traseira</string>
+    <string name="camera_front">Câmera frontal</string>
+    <string name="camera_external">Câmera externa</string>
+    <string name="no_camera">Nenhuma câmera encontrada</string>
+    <string name="camera_failed">Não foi possível abrir a câmera</string>
+    <string name="camera_permission_needed">Permita o acesso à câmera para ver a imagem de ré</string>
+    <string name="grant_permission">Permitir câmera</string>
+    <string name="close">Fechar</string>
+
+    <string name="enable_service">Ativar menu flutuante e tela dividida</string>
+    <string name="service_title">Ativar controle do carro</string>
+    <string name="service_explanation">Para dividir a tela e manter o menu sobre o Maps e o Spotify, ative “Multimedia Car App” nas configurações de acessibilidade.\n\nO serviço verifica apenas qual app está visível e se o teclado está aberto. Ele não armazena nem envia dados.</string>
+    <string name="open_settings">Abrir configurações</string>
+    <string name="not_now">Agora não</string>
+    <string name="service_description">Mantém o menu visível sobre outros apps e aciona a tela dividida com Maps e Spotify. Verifica qual app está visível e se o teclado está aberto, sem armazenar nem enviar dados.</string>
+    <string name="app_unavailable">%1$s não está instalado e a Play Store não pôde ser aberta</string>
+    <string name="split_failed">Não foi possível dividir a tela</string>
+</resources>

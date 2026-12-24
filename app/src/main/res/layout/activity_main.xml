@@ -1,0 +1,167 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_home"
+    android:baselineAligned="false"
+    android:orientation="horizontal">
+
+    <com.example.multimediacarapp.RailView
+        android:id="@+id/rail"
+        android:layout_width="@dimen/rail_width"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:id="@+id/content"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextClock
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-light"
+                    android:textColor="@color/white"
+                    android:textSize="72sp" />
+
+                <TextClock
+                    android:id="@+id/date"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/car_text_secondary"
+                    android:textSize="24sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/wifi"
+                android:layout_width="wrap_content"
+                android:layout_height="72dp"
+                android:background="@drawable/bg_rail_item"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp">
+
+                <ImageView
+                    android:id="@+id/wifi_icon"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:contentDescription="@string/wifi"
+                    android:src="@drawable/ic_wifi" />
+
+                <TextView
+                    android:id="@+id/wifi_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:ellipsize="end"
+                    android:maxWidth="240dp"
+                    android:maxLines="1"
+                    android:textColor="@color/white"
+                    android:textSize="20sp"
+                    tools:text="Minha rede" />
+            </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/menu_position"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:background="@drawable/bg_rail_item"
+                android:contentDescription="@string/menu_position"
+                android:padding="16dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_settings" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:baselineAligned="false"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/app_maps"
+                style="@style/Widget.Car.App">
+
+                <ImageView
+                    android:id="@+id/app_maps_icon"
+                    style="@style/Widget.Car.AppIcon"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_map" />
+
+                <TextView
+                    style="@style/Widget.Car.AppLabel"
+                    android:text="@string/app_maps" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/app_spotify"
+                style="@style/Widget.Car.App">
+
+                <ImageView
+                    android:id="@+id/app_spotify_icon"
+                    style="@style/Widget.Car.AppIcon"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_music" />
+
+                <TextView
+                    style="@style/Widget.Car.AppLabel"
+                    android:text="@string/app_spotify" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/app_split"
+                style="@style/Widget.Car.App">
+
+                <ImageView
+                    style="@style/Widget.Car.AppIcon"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_split" />
+
+                <TextView
+                    style="@style/Widget.Car.AppLabel"
+                    android:text="@string/app_split" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/app_camera"
+                style="@style/Widget.Car.App">
+
+                <ImageView
+                    style="@style/Widget.Car.AppIcon"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_camera" />
+
+                <TextView
+                    style="@style/Widget.Car.AppLabel"
+                    android:text="@string/reverse_camera" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/enable_service"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginTop="16dp"
+            android:text="@string/enable_service"
+            android:textAllCaps="false"
+            android:textSize="20sp" />
+    </LinearLayout>
+</LinearLayout>

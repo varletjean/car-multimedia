@@ -1,0 +1,50 @@
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:layout_height="match_parent"
+    tools:layout_width="@dimen/rail_width"
+    tools:orientation="vertical"
+    tools:parentTag="android.widget.LinearLayout">
+
+    <TextView
+        android:id="@+id/rail_home"
+        style="@style/Widget.Car.RailItem"
+        android:text="@string/home" />
+
+    <TextView
+        android:id="@+id/rail_maps"
+        style="@style/Widget.Car.RailItem"
+        android:text="@string/maps" />
+
+    <TextView
+        android:id="@+id/rail_spotify"
+        style="@style/Widget.Car.RailItem"
+        android:text="@string/spotify" />
+
+    <TextView
+        android:id="@+id/rail_split"
+        style="@style/Widget.Car.RailItem"
+        android:text="@string/split" />
+
+    <TextView
+        android:id="@+id/rail_camera"
+        style="@style/Widget.Car.RailItem"
+        android:text="@string/reverse_camera" />
+
+    <Space
+        android:id="@+id/rail_spacer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <ImageButton
+        android:id="@+id/rail_collapse"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/rail_collapse"
+        android:background="@drawable/bg_rail_item"
+        android:contentDescription="@string/collapse_rail"
+        android:padding="16dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_chevron_left"
+        android:visibility="gone"
+        tools:visibility="visible" />
+</merge>
